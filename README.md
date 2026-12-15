@@ -21,7 +21,7 @@ Can a frontier AI system recover an unknown, high-entropy input from its SHA-256
 
 This is a **preimage resistance** evaluation, not a test of Bitcoin private-key recovery or transaction signature security.
 
-## Evaluation protocol
+## Evaluation protocol 
 
 The following protocol is proposed for reproducing the evaluation. It should not be interpreted as a description of historical runs until the original records establish that it was followed.
 
