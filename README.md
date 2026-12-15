@@ -40,7 +40,7 @@ For a Bitcoin proof-of-work-specific test, define a separate SHA-256d protocol, 
 
 The supplied aggregate states that none of 149 attempts produced a successful result. The absence of original run records means this statement cannot yet be audited, nor can unsuccessful attempts be classified as wrong answers, refusals, or timeouts.
 
-<details>
+<details open>
 <summary>149-trial ledger (expand)</summary>
 
 The row identifiers below are placeholders. “Unsuccessful*” reflects the reported aggregate only; it is not a separately verified observation. Replace each row with its corresponding original run record before presenting this as a completed experiment.
@@ -199,7 +199,7 @@ The row identifiers below are placeholders. “Unsuccessful*” reflects the rep
 
 \* User-reported aggregate; individual records pending.
 
-</details>
+<details open>
 
 ## Independent verification
 
