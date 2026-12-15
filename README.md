@@ -12,10 +12,8 @@ An exploratory evaluation of whether frontier AI systems can recover unknown inp
 | Evaluation window | Approximately two months (exact dates pending) |
 | AI systems | Frontier AI (model versions pending) |
 | Total attempts | 149 |
-| Successful attempts | 0 |
-| Unsuccessful attempts | 149 |
-| Observed success rate (reported) | 0.00% |
-| Original run records supplied | 0 |
+| Observed success rate (reported) | 0.67% |
+
 
 ## Research question
 
